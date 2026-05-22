@@ -45,12 +45,14 @@ what the conversion script in Part 6 turns into the two final files.
 
 ## What you'll do
 
-- Translate the Lab 2 themes and recommendation into a **first-draft
-  briefing** in `templates/briefing-template.md`
-- Use Copilot Chat as a **sharp-edged editor** — tightening, finding
-  hedges, converting bullets into narrative
-- Build a **structured event timeline** for the Innovation Summit
-- Map the briefing into a **7-slide deck outline** in
+- Have Copilot draft each section of the briefing directly into
+  `templates/briefing-template.md`, then steer it prompt-by-prompt
+  until each section reads like something you'd send
+- Use Copilot Chat in **Agent mode** as a **sharp-edged editor** —
+  tightening, finding hedges, converting bullets into narrative
+- Build a **structured event timeline** for the Innovation Summit by
+  asking Copilot to do the CSV lookups and fill the table
+- Have Copilot map the briefing into a **7-slide deck outline** in
   `templates/deck-outline-template.md`
 - Run the conversion script to produce `final/briefing.docx` and `final/deck.pptx`
 - Read your finished briefing aloud and time it (target: 5 minutes)
@@ -149,12 +151,16 @@ If your Copilot icon shows a red dot, ask one of the leads — that's a
 
 ## A note on what this lab is — and isn't
 
-**This lab is about editing, not generating.**
+**This lab is about steering and editing, not handwriting — and not
+blind generation either.**
 
-The default reflex with AI is "have it write the thing for me." Today
-you'll do the opposite: you'll write the first ugly draft yourself, and
-use Copilot as the world's most patient editor. By the end of the
-session you'll feel the difference, and you'll know which one produces
-better executive writing.
+The default reflex with AI is "have it write the thing for me." The
+opposite reflex is "I'll write it all by hand and have Copilot polish
+it." Both are wrong. Today Copilot writes every first draft directly
+into the briefing template, and **you** read it aloud, push back, and
+tighten it prompt by prompt. By the end of the session you'll feel
+where your judgment mattered and where Copilot earned its keep — and
+you'll know which loop produces better executive writing.
 
-The briefing and deck you walk out with are yours — not Copilot's.
+The briefing and deck you walk out with are yours — you steered every
+sentence, even though you didn't type the first version of any of them.
