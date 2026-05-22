@@ -3,7 +3,8 @@
 > **Goal:** In 60 minutes, turn the Lab 2 themes and recommendation into
 > two polished, executive-ready deliverables — a `.docx` overview and a
 > `.pptx` deck — that your COO could read in 5 minutes and act on.
-> Copilot is your editor today, not your author.
+> Copilot drafts every section; you steer, push back, and tighten
+> until each one reads like something you'd send.
 
 ## Before you begin
 
@@ -17,8 +18,11 @@ mattered and where Copilot earned its keep.
 
 Two things to keep in mind as you go:
 
-- **The briefing is `templates/briefing-template.md`.** That's the file
-  every prompt below writes into. Keep that tab open the whole lab.
+- **The briefing is `templates/briefing-template.md`.** That's where
+  most prompts below write. Two exceptions: Part 4 writes the timeline
+  into `templates/timeline-template.md`, and Part 6 writes the deck
+  outline into `templates/deck-outline-template.md`. Keep all three
+  tabs handy.
 - **Every prompt goes into the Copilot Chat panel in Agent mode.**
   Agent mode is what lets Copilot read your other open files (the
   persona, the options memo, the themes) and edit the template directly
@@ -186,12 +190,12 @@ Iterate until the paragraph in the template reads sharp and direct.
 This is the most important section of the briefing — and the most
 common one to get wrong. The instinct is to make it a bullet list.
 **Don't.** Executives skip bulleted "why" sections because they don't
-tell a story. Yours will be **two short paragraphs of prose**, written
-one at a time.
+tell a story. Yours will be **three short paragraphs of prose**,
+written one at a time.
 
-**Per-loop budget: ~6 min each** (1 min asking Copilot for bullets,
-1 min reviewing the bullets, 2 min for the bullets-to-paragraph round
-trip, 2 min reading aloud and assessing fidelity). If you fall behind,
+**Per-loop budget: ~4 min each** (1 min asking Copilot for bullets,
+1 min reviewing the bullets, 1 min for the bullets-to-paragraph round
+trip, 1 min reading aloud and assessing fidelity). If you fall behind,
 trim the bullet review — but do **not** skip the read-aloud step. That
 step is where you learn to edit AI output instead of accepting it.
 
@@ -207,28 +211,30 @@ Ask Copilot to create the scratch area for you. Paste into Copilot Chat:
 
 ```
 At the bottom of templates/briefing-template.md, add a new heading
-"## Scratch (delete before sending)" with two empty subsections under
-it: "### Loop 1 bullets — What did the data say?" and "### Loop 2
-bullets — Why this shape, and what would we learn?". Leave them empty;
-I'll fill them with the next prompts.
+"## Scratch (delete before sending)" with three empty subsections under
+it: "### Loop 1 bullets — What did the data and stakeholders say?",
+"### Loop 2 bullets — Why does this shape serve those signals?", and
+"### Loop 3 bullets — What would we learn from running it?". Leave
+them empty; I'll fill them with the next prompts.
 ```
 
-You'll run the same shape twice — once per paragraph. Each loop is
-three prompts: Copilot drafts bullets in the scratch area, you review
+You'll run the same shape three times — once per paragraph. Each loop
+is two prompts: Copilot drafts bullets in the scratch area, you review
 them, then Copilot converts bullets to a paragraph and you push back.
 
-### Loop 1 — Paragraph 1: What did the data say?
+### Loop 1 — Paragraph 1: What did the data and stakeholders say?
 
 **Prompt 1.1 — Draft the bullets into the scratch area.**
 In Copilot Chat, paste:
 
 ```
 Read from-previous-session/themes.md and from-previous-session/options-memo.md.
-Then write 4–6 bullets answering "What did the data say?" — the signals
-from the submissions, stakeholder interviews, and audience survey that
-point at the recommended program shape. Write the bullets directly into
-the "### Loop 1 bullets" subsection of templates/briefing-template.md.
-Keep each bullet short and concrete. Don't editorialize.
+Then write 4–6 bullets answering "What did the data and stakeholders
+say?" — the signals from the submissions, stakeholder interviews, and
+audience survey that point at the recommended program shape. Write the
+bullets directly into the "### Loop 1 bullets" subsection of
+templates/briefing-template.md. Keep each bullet short and concrete.
+Don't editorialize.
 ```
 
 Accept the edit. **Read the bullets.** If one is wrong or missing the
@@ -256,18 +262,19 @@ bullets, or does it just sound fancier?** If it's the second, push
 back in chat: *"That's flowery. Tighten to 60 words and reuse the same
 language the bullets used. Re-apply."*
 
-### Loop 2 — Paragraph 2: Why this shape, and what would we learn?
+### Loop 2 — Paragraph 2: Why does this shape serve those signals?
 
-Same three prompts, second subsection of the scratch area.
+Same two prompts, second subsection of the scratch area.
 
 **Prompt 2.1 — Draft the bullets.** In Copilot Chat, paste:
 
 ```
 Now write 4–6 bullets answering: "Why does this program shape serve
-those signals, and what would we learn from running it?" Use the same
-sources (themes.md and options-memo.md). Close with one bullet on what
-we'd learn from running this shape. Write directly into the "### Loop 2
-bullets" subsection of templates/briefing-template.md.
+those signals?" Use the same sources (themes.md and options-memo.md).
+Focus on how the three-track + lightning-block shape maps to the
+signals from Loop 1 — not on what we'd learn (that's the next loop).
+Write directly into the "### Loop 2 bullets" subsection of
+templates/briefing-template.md.
 ```
 
 Review the bullets. Push back the same way: *"Bullet 2 repeats Loop 1
@@ -281,27 +288,61 @@ Chat, paste:
 Take the bullets in the "### Loop 2 bullets" subsection and rewrite
 them as a single short paragraph (~60–70 words) for the "Why this
 program shape" section of templates/briefing-template.md. Add it as
-paragraph 2 (after paragraph 1, with a blank line between them). Fold
-the "what we'd learn" bullet into the last sentence — do not run it
-as a separate paragraph. Keep the logic; don't add anything new.
+paragraph 2 (after paragraph 1, with a blank line between them). Keep
+the logic; don't add anything new.
 ```
 
 Read paragraphs 1 and 2 aloud together. They should flow. If paragraph
 2 contradicts or repeats paragraph 1, push back in chat.
 
+### Loop 3 — Paragraph 3: What would we learn from running it?
+
+Same two prompts, third subsection of the scratch area.
+
+**Prompt 3.1 — Draft the bullets.** In Copilot Chat, paste:
+
+```
+Now write 3–5 bullets answering: "What would we learn from running
+this program shape that we don't already know?" Use the same sources
+(themes.md and options-memo.md). Focus on the open questions Year 1
+would answer — which themes draw the strongest day-of attendance,
+whether the lightning block is the right home for cross-cutting
+content, and anything else this shape would teach us. Write directly
+into the "### Loop 3 bullets" subsection of
+templates/briefing-template.md.
+```
+
+Review the bullets. Push back if any of them restate Loop 1 or Loop 2
+instead of naming something we'd actually learn.
+
+**Prompt 3.2 — Convert to paragraph 3 in the Why section.** In Copilot
+Chat, paste:
+
+```
+Take the bullets in the "### Loop 3 bullets" subsection and rewrite
+them as a single short paragraph (~60–70 words) for the "Why this
+program shape" section of templates/briefing-template.md. Add it as
+paragraph 3 (after paragraph 2, with a blank line between them). Keep
+the logic; don't add anything new.
+```
+
+Read paragraphs 1, 2, and 3 aloud together. They should flow as a
+single argument: what we heard, why this shape, what we'd learn. If
+paragraph 3 just restates the others, push back in chat.
+
 ### Clean up the scratch area
 
-Once both paragraphs are in the Why section and you're happy with
-them, paste into Copilot Chat:
+Once all three paragraphs are in the Why section and you're happy
+with them, paste into Copilot Chat:
 
 ```
-Delete the "## Scratch (delete before sending)" heading and both of
-its subsections from templates/briefing-template.md. Leave the rest
-of the file untouched.
+Delete the "## Scratch (delete before sending)" heading and all three
+of its subsections from templates/briefing-template.md. Leave the
+rest of the file untouched.
 ```
 
-Your Why section is now two paragraphs, ~120–140 words total, with no
-scratch leftover.
+Your Why section is now three paragraphs, ~180–210 words total, with
+no scratch leftover.
 
 ---
 
@@ -320,7 +361,10 @@ B / C headers) and **one combined paragraph** for themes 4 and 5
 shape if you get stuck.
 
 **Where this lands:** the Themes section of
-`templates/briefing-template.md` (four paragraph placeholders).
+`templates/briefing-template.md` — replace the single blockquote with
+four paragraphs in this order: Track A, Track B, Track C, then one
+combined paragraph for the lightning-block themes (Developer
+Experience + Engineering Leadership).
 
 **Where you'll prompt:** the Copilot Chat panel, in Agent mode.
 
@@ -333,9 +377,11 @@ prompt and ask for one combined paragraph.
 Read the entry for "<theme name>" in from-previous-session/themes.md.
 Rewrite it for a skeptical COO (Alex — see templates/exec-persona.md)
 as a 3-sentence paragraph max. Name the audience the track serves.
-No jargon, no marketing voice. Write the paragraph directly into the
-matching placeholder in the Themes section of
-templates/briefing-template.md.
+No jargon, no marketing voice. Append it to the Themes section of
+templates/briefing-template.md as paragraph N (Track A / Track B /
+Track C / lightning block), replacing the single blockquote
+placeholder on the first paragraph and adding the subsequent
+paragraphs below it.
 ```
 
 After each paragraph lands in the template, **read it aloud.** Push
@@ -407,8 +453,9 @@ anything is off, push back in chat with the specific row.
 
 ```
 Copy the entire Markdown table from templates/timeline-template.md
-into the "Event timeline" section of templates/briefing-template.md,
-replacing the placeholder there. Paste it inline — don't link to it.
+into the `## Event timeline at a glance` section of
+templates/briefing-template.md, replacing the blockquote placeholder
+there. Paste it inline — don't link to it.
 ```
 
 ---
@@ -485,14 +532,20 @@ In Copilot Chat, paste:
 ```
 Read templates/briefing-template.md (the briefing you just finished)
 and map it into the 7-slide outline in
-templates/deck-outline-template.md. For each slide, fill the
-"> [Replace…]" placeholder with a 1-line title (use the heading
-already in the template) and 3–5 short bullets. Don't add content
-that isn't in the briefing. Keep each bullet to one short line.
-Don't add or remove any "#" headings — the deck has 7 slides by
-design. Don't add "##" headings inside a slide — Pandoc reads them
-as new slide breaks. Apply all changes to
-templates/deck-outline-template.md.
+templates/deck-outline-template.md. Each slide already has an H1
+heading that IS the slide title — leave every "#" heading exactly as
+written. For each slide, replace only the "> [Replace…]" blockquote
+beneath the heading; do not add, remove, or rewrite the H1 title.
+For slides 2–7, replace the blockquote with 3–5 short bullets pulled
+from the matching section of the briefing — one short line each, no
+content that isn't in the briefing. **Special case — slide 1 (the
+cover slide "Meridian Innovation Summit — Program Recommendation"):**
+its blockquote asks for three lines, not bullets. Replace it with
+exactly three lines — your name + role, today's date, and the
+sentence "Decision requested" — not a bulleted list. Don't add or
+remove any "#" headings — the deck has 7 slides by design. Don't add
+"##" headings inside a slide — Pandoc reads them as new slide
+breaks. Apply all changes to templates/deck-outline-template.md.
 ```
 
 Open `templates/deck-outline-template.md` and skim the result. If a

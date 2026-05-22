@@ -1,10 +1,10 @@
 # Meridian Innovation Summit — Program Recommendation
 
-> **Replace every blockquote in this template with your own writing.**
-> The blockquotes are placeholders to get you unstuck — they're
-> deliberately weak. Your job is to write the first ugly draft, then
-> use Copilot Chat to sharpen it. The placeholders should be gone by
-> the end of the lab.
+> **Replace every blockquote in this template with content from
+> Copilot.** The blockquotes are placeholders that the prompts in
+> `lab/03-briefing.md` will instruct Copilot to overwrite, one
+> section at a time, in Agent mode. The placeholders should be gone
+> by the end of the lab.
 
 ## TL;DR (3 sentences max)
 
