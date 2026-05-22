@@ -1,6 +1,6 @@
 # Lab 3 — From Strategy to Executive Story
 
-> **Goal:** In 60 minutes, turn the Lab 2 themes and recommendation into
+> **Goal:** In about 60 minutes, turn the Lab 2 themes and recommendation into
 > two polished, executive-ready deliverables — a `.docx` overview and a
 > `.pptx` deck — that your COO could read in 5 minutes and act on.
 > Copilot drafts every section; you steer, push back, and tighten
@@ -378,10 +378,11 @@ Read the entry for "<theme name>" in from-previous-session/themes.md.
 Rewrite it for a skeptical COO (Alex — see templates/exec-persona.md)
 as a 3-sentence paragraph max. Name the audience the track serves.
 No jargon, no marketing voice. Append it to the Themes section of
-templates/briefing-template.md as paragraph N (Track A / Track B /
-Track C / lightning block), replacing the single blockquote
-placeholder on the first paragraph and adding the subsequent
-paragraphs below it.
+templates/briefing-template.md as paragraph N (1 = Track A, 2 = Track
+B, 3 = Track C, 4 = combined lightning-block paragraph). If the single
+blockquote placeholder is still present (it will be on the first run),
+replace it with this paragraph. Otherwise append this paragraph below
+the last existing one with a blank line between paragraphs.
 ```
 
 After each paragraph lands in the template, **read it aloud.** Push
@@ -443,8 +444,8 @@ Apply all changes to templates/timeline-template.md.
 **Step 3 — Verify.** Open `templates/timeline-template.md` and skim
 the table. Spot-check three things: (a) every track cell has a 45-min
 session, not a 30-min one (the six 30-min sessions are S011, S012,
-S017, S022, S026, S028 — they should only appear in the lightning
-block row); (b) the closing recap row says `16:30–17:00`, not
+S017, S022, S026, S028 — they should not appear in any track or
+lightning row); (b) the closing recap row says `16:30–17:00`, not
 `16:00–16:30`; (c) the three lightning-block surnames match speakers
 whose theme is Developer experience or Engineering leadership. If
 anything is off, push back in chat with the specific row.
